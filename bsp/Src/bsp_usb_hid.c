@@ -58,16 +58,24 @@ void bsp_usb_hid_pack_and_go()
     reportData[3] = dy & 0xFF;
     reportData[4] = (dy >> 8) & 0xFF;
 
-    int16_t encoder_raw = usb_hid_data.encoder_step;
-    int8_t wheel_clamped = 0;
-    if (encoder_raw > 127) {
-        wheel_clamped = 127;
-    } else if (encoder_raw < -127) {
-        wheel_clamped = -127;
-    } else {
-        wheel_clamped = (int8_t)encoder_raw;
+    if (usb_hid_data.encoder_new_data)
+    {
+        int16_t encoder_raw = usb_hid_data.encoder_step;
+        int8_t wheel_clamped = 0;
+        if (encoder_raw > 127) {
+            wheel_clamped = 127;
+        } else if (encoder_raw < -127) {
+            wheel_clamped = -127;
+        } else {
+            wheel_clamped = (int8_t)encoder_raw;
+        }
+        reportData[5] = (uint8_t)wheel_clamped;
+        usb_hid_data.encoder_new_data = 0;
     }
-    reportData[5] = (uint8_t)wheel_clamped;
+    else
+    {
+        reportData[5] = 0;
+    }
 
     memcpy(hid_event.ux_device_class_hid_event_buffer, reportData, sizeof(reportData));
     hid_event.ux_device_class_hid_event_length = sizeof(reportData);

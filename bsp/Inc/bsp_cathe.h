@@ -16,6 +16,7 @@ typedef struct
     uint8_t left_back_key;
 
     int16_t encoder_step;
+    uint8_t encoder_new_data;
 
     int16_t dx;
     int16_t dy;

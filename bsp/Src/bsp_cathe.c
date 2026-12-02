@@ -15,6 +15,7 @@ void bsp_cathe_init()
     usb_hid_data.left_back_key = 0;
 
     usb_hid_data.encoder_step = 0;
+    usb_hid_data.encoder_new_data = 0;
 
     usb_hid_data.dx = 0;
     usb_hid_data.dy = 0;

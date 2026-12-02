@@ -14,6 +14,10 @@ void app_task_encoder(ULONG thread_input)
     {
         bsp_encoder_scan();
         usb_hid_data.encoder_step = bsp_encoder_get_step();
+        if (usb_hid_data.encoder_step != 0)
+        {
+            usb_hid_data.encoder_new_data = 1;
+        }
         tx_thread_sleep(1);
     }
 }

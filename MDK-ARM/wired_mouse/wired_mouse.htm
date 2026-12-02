@@ -3,7 +3,7 @@
 <title>Static Call Graph - [wired_mouse\wired_mouse.axf]</title></head>
 <body><HR>
 <H1>Static Call Graph for image wired_mouse\wired_mouse.axf</H1><HR>
-<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 6160001: Last Updated: Fri Nov  6 21:20:03 2026
+<BR><P>#&#060CALLGRAPH&#062# ARM Linker, 6160001: Last Updated: Wed Dec  2 15:42:51 2026
 <BR><P>
 <H3>Maximum Stack Usage =        464 bytes + Unknown(Functions without stacksize, Cycles, Untraceable Function Pointers)</H3><H3>
 Call chain for Maximum Stack Depth:</H3>
@@ -2908,7 +2908,7 @@ Global Symbols
 <BR>[Called By]<UL><LI><a href="#[66]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_ux_device_class_hid_interrupt_thread
 </UL>
 
-<P><STRONG><a name="[69]"></a>app_task_encoder</STRONG> (Thumb, 26 bytes, Stack size 0 bytes, threadx_encoder.o(.text.app_task_encoder))
+<P><STRONG><a name="[69]"></a>app_task_encoder</STRONG> (Thumb, 38 bytes, Stack size 0 bytes, threadx_encoder.o(.text.app_task_encoder))
 <BR><BR>[Stack]<UL><LI>Max Depth = 24<LI>Call Chain = app_task_encoder &rArr; _tx_thread_sleep &rArr; _tx_thread_system_suspend
 </UL>
 <BR>[Calls]<UL><LI><a href="#[129]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_tx_thread_sleep
@@ -2927,7 +2927,7 @@ Global Symbols
 </UL>
 <BR>[Address Reference Count : 1]<UL><LI> threadx_tasks.o(.text.app_task_start)
 </UL>
-<P><STRONG><a name="[67]"></a>app_task_pc</STRONG> (Thumb, 68 bytes, Stack size 24 bytes, threadx_pc.o(.text.app_task_pc))
+<P><STRONG><a name="[67]"></a>app_task_pc</STRONG> (Thumb, 70 bytes, Stack size 24 bytes, threadx_pc.o(.text.app_task_pc))
 <BR><BR>[Stack]<UL><LI>Max Depth = 176<LI>Call Chain = app_task_pc &rArr; bsp_usb_hid_pack_and_go &rArr; _ux_device_class_hid_event_set &rArr; _ux_utility_event_flags_set &rArr; _txe_event_flags_set &rArr; _tx_event_flags_set &rArr; _tx_thread_system_resume
 </UL>
 <BR>[Calls]<UL><LI><a href="#[186]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;bsp_usb_hid_pack_and_go
@@ -2960,7 +2960,7 @@ Global Symbols
 </UL>
 <BR>[Address Reference Count : 1]<UL><LI> threadx_tasks.o(.text.app_task_start)
 </UL>
-<P><STRONG><a name="[193]"></a>bsp_cathe_init</STRONG> (Thumb, 22 bytes, Stack size 0 bytes, bsp_cathe.o(.text.bsp_cathe_init))
+<P><STRONG><a name="[193]"></a>bsp_cathe_init</STRONG> (Thumb, 24 bytes, Stack size 0 bytes, bsp_cathe.o(.text.bsp_cathe_init))
 <BR><BR>[Called By]<UL><LI><a href="#[188]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;bsp_init
 </UL>
 
@@ -3119,7 +3119,7 @@ Global Symbols
 <BR>[Called By]<UL><LI><a href="#[188]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;bsp_init
 </UL>
 
-<P><STRONG><a name="[186]"></a>bsp_usb_hid_pack_and_go</STRONG> (Thumb, 140 bytes, Stack size 56 bytes, bsp_usb_hid.o(.text.bsp_usb_hid_pack_and_go))
+<P><STRONG><a name="[186]"></a>bsp_usb_hid_pack_and_go</STRONG> (Thumb, 154 bytes, Stack size 56 bytes, bsp_usb_hid.o(.text.bsp_usb_hid_pack_and_go))
 <BR><BR>[Stack]<UL><LI>Max Depth = 152<LI>Call Chain = bsp_usb_hid_pack_and_go &rArr; _ux_device_class_hid_event_set &rArr; _ux_utility_event_flags_set &rArr; _txe_event_flags_set &rArr; _tx_event_flags_set &rArr; _tx_thread_system_resume
 </UL>
 <BR>[Calls]<UL><LI><a href="#[15c]">&gt;&gt;</a>&nbsp;&nbsp;&nbsp;_ux_device_class_hid_event_set
